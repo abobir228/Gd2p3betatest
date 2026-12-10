@@ -1,0 +1,20 @@
+{
+    "geode": "5.0.0",
+    "gd": {
+        "win": "2.2081",
+        "android": "2.2081"
+    },
+    "id": "abobir228.gdeditor23",
+    "name": "GD Editor 2.3",
+    "version": "v1.0.0",
+    "developer": "abobir228",
+    "description": "GDPS 2.3",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
+    "resources": {
+        "sprites": [
+            "resources/logo.png"
+        ]
+    }
+}
