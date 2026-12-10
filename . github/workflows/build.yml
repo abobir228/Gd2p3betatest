@@ -1,0 +1,15 @@
+name: Build GDPS Mod
+on: [push, workflow_dispatch]
+jobs:
+  android64:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: geode-sdk/build-geode-mod@main
+        id: build
+        with:
+          target: android64
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gd-editor-23-android64
+          path: ${{ steps.build.outputs.build-output }}
